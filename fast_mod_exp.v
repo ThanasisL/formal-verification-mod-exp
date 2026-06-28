@@ -51,13 +51,10 @@ Proof.
       rewrite Z.mul_mod_idemp_r.
       rewrite <- Z.pow_2_r.
       rewrite <- Z.pow_mul_r by lia.
-      rewrite <- Z.mul_assoc.
-      
+      rewrite <- Z.mul_assoc.      
       cbn.
       reflexivity.
-      repeat lia.
-      
-    
+      repeat lia.  
       repeat lia.
       repeat lia.
     + (* Side conditions for IH *)
